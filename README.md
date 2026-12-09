@@ -106,7 +106,7 @@ ISTA (*Iterative Shrinkage-Thresholding Algorithm*) [3] alterna un paso de gradi
 $$
 \theta^{(k+1)} = \mathcal{S}_{\lambda/L}\left(\theta^{(k)} - \tfrac{1}{L}A^{T}\left(A\theta^{(k)} - y\right)\right),
 \qquad
-\mathcal{S}_{t}(z) = \operatorname{sign}(z)\max\left(|z| - t,\ 0\right)
+\mathcal{S}_{t}(z) = \mathrm{sign}(z)\max\left(|z| - t,\ 0\right)
 $$
 
 - $L = \lambda_{\max}(H^{T}H) = 19$: el máximo número de instantes abiertos por píxel (constante de Lipschitz del gradiente).
